@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script">
+    <sys_script action="INSERT_OR_UPDATE">
+        <abort_action>false</abort_action>
+        <access>package_private</access>
+        <action_delete>false</action_delete>
+        <action_insert>true</action_insert>
+        <action_query>false</action_query>
+        <action_update>true</action_update>
+        <active>true</active>
+        <add_message>false</add_message>
+        <advanced>true</advanced>
+        <change_fields>false</change_fields>
+        <client_callable>false</client_callable>
+        <collection>x_1432404_lvr_vehicle_servicing</collection>
+        <condition/>
+        <description/>
+        <execute_function>false</execute_function>
+        <filter_condition table="x_1432404_lvr_vehicle_servicing">ticket_statusCHANGESTOclosed^EQ<item display_value="Closed" endquery="false" field="ticket_status" goto="false" newquery="false" operator="CHANGESTO" or="false" value="closed"/>
+            <item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/>
+        </filter_condition>
+        <is_rest>false</is_rest>
+        <message/>
+        <name>Update Tracker on Servicing Ticket Close</name>
+        <order>100</order>
+        <priority>100</priority>
+        <rest_method/>
+        <rest_method_text/>
+        <rest_service/>
+        <rest_service_text/>
+        <rest_variables/>
+        <role_conditions/>
+        <script><![CDATA[(function executeRule(current, previous /*null when async*/) {
+
+	// This business rule runs on the Vehicle Servicing ticket.
+    // It updates the related Vehicle Tracker record when the ticket is closed.
+
+    // Get the value of the Vehicle Status from the current Servicing ticket.
+    var newVehicleStatus = current.getValue('vehicle_status');
+
+    // Get the sys_id of the related Vehicle Tracker record.
+    // IMPORTANT: Assuming the reference field on the Servicing Ticket is named 'u_vehicle_tracker'.
+    // Please update this variable if the name is different.
+    var trackerSysId = current.getValue('vehicle_tracker');
+
+    // Exit the rule if there is no Vehicle Tracker associated with the ticket.
+    if (!trackerSysId) {
+        return;
+    }
+
+    // Initialize a GlideRecord to query the Vehicle Tracker table.
+    // IMPORTANT: Please verify 'x_1432404_lvr_vehicle_tracker' is the correct name for your Vehicle Tracker table.
+    var grTracker = new GlideRecord('x_1432404_lvr_vehicle_tracker');
+
+    // Find the specific Vehicle Tracker record.
+    if (grTracker.get(trackerSysId)) {
+
+        // Log the current values for debugging.
+        gs.info("Updating Vehicle Tracker " + trackerSysId + " from Servicing Ticket " + current.sys_id);
+        gs.info("New Vehicle Status to be set: " + newVehicleStatus);
+        
+        // Update the Vehicle Status field on the tracker record to match the servicing ticket.
+        // IMPORTANT: Assuming the field is named 'u_vehicle_status' on the tracker.
+        grTracker.setValue('vehicle_status', newVehicleStatus);
+
+        // Update the Ticket Status on the tracker to 'Closed'.
+        // IMPORTANT: Assuming the field is named 'u_ticket_status' on the tracker.
+        grTracker.setValue('ticket_status', 'closed');
+
+        // Update the record in the database.
+        grTracker.update();
+        gs.info("Vehicle Tracker " + trackerSysId + " successfully updated.");
+    }
+})(current, previous);]]></script>
+        <sys_class_name>sys_script</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-07 23:38:48</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>c0314468c35b221095f9becdd40131f8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Update Tracker on Servicing Ticket Close</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="LV Request &amp;amp; Inventory" source="x_1432404_lvr">09bfe87cc3e1221095f9becdd4013115</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="LV Request &amp;amp; Inventory">09bfe87cc3e1221095f9becdd4013115</sys_scope>
+        <sys_update_name>sys_script_c0314468c35b221095f9becdd40131f8</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-07 23:38:48</sys_updated_on>
+        <template/>
+        <when>after</when>
+    </sys_script>
+    <sys_translated_text action="delete_multiple" query="documentkey=c0314468c35b221095f9becdd40131f8"/>
+    <sys_es_latest_script action="INSERT_OR_UPDATE">
+        <id>c0314468c35b221095f9becdd40131f8</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-07 23:38:47</sys_created_on>
+        <sys_id>bdc104e8c35b221095f9becdd40131fc</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-07 23:38:47</sys_updated_on>
+        <table>sys_script</table>
+        <use_es_latest>true</use_es_latest>
+    </sys_es_latest_script>
+</record_update>

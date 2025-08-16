@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sc_cat_item_category">
+    <sc_cat_item_category action="DELETE">
+        <sc_cat_item display_value="Return Reschedule">9f3f2c57c361221095f9becdd4013164</sc_cat_item>
+        <sc_category display_value="Return Reschedule">b1bfa897c361221095f9becdd40131e0</sc_category>
+        <sys_class_name>sc_cat_item_category</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-05-21 16:17:51</sys_created_on>
+        <sys_id>66d0701bc361221095f9becdd40131ad</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Return Reschedule.Return Reschedule</sys_name>
+        <sys_package display_value="LV Request &amp;amp; Inventory" source="x_1432404_lvr">09bfe87cc3e1221095f9becdd4013115</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="LV Request &amp;amp; Inventory">09bfe87cc3e1221095f9becdd4013115</sys_scope>
+        <sys_update_name>sc_cat_item_category_66d0701bc361221095f9becdd40131ad</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-05-21 16:17:51</sys_updated_on>
+    </sc_cat_item_category>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="LV Request &amp;amp; Inventory">09bfe87cc3e1221095f9becdd4013115</application>
+        <file_path/>
+        <instance_id>60e08d001b928a5439a54089bd4bcb2f</instance_id>
+        <instance_name>dev271598</instance_name>
+        <name>sc_cat_item_category_66d0701bc361221095f9becdd40131ad</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sc_cat_item_category"><sc_cat_item_category action="INSERT_OR_UPDATE"><sc_cat_item display_value="Return Reschedule">9f3f2c57c361221095f9becdd4013164</sc_cat_item><sc_category display_value="Return Reschedule">b1bfa897c361221095f9becdd40131e0</sc_category><sys_class_name>sc_cat_item_category</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-05-21 16:17:51</sys_created_on><sys_id>66d0701bc361221095f9becdd40131ad</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Return Reschedule.Return Reschedule</sys_name><sys_package display_value="LV Request &amp;amp; Inventory" source="x_1432404_lvr">09bfe87cc3e1221095f9becdd4013115</sys_package><sys_policy/><sys_scope display_value="LV Request &amp;amp; Inventory">09bfe87cc3e1221095f9becdd4013115</sys_scope><sys_update_name>sc_cat_item_category_66d0701bc361221095f9becdd40131ad</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-05-21 16:17:51</sys_updated_on></sc_cat_item_category></record_update>]]></payload>
+        <payload_hash>1116951615</payload_hash>
+        <record_name>Return Reschedule.Return Reschedule</record_name>
+        <reverted_from/>
+        <source>f302f070c325221095f9becdd401315b</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-05-21 16:17:51</sys_created_on>
+        <sys_id>22d0701bc361221095f9becdd40131b1</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>196f3a30d7a0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-05-21 16:17:51</sys_updated_on>
+        <type>Catalog Item Category</type>
+        <update_guid>26d0701b0a612210a9c6f6e2084a6bb0</update_guid>
+        <update_guid_history>26d0701b0a612210a9c6f6e2084a6bb0:1116951615</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="Return Reschedule.Return Reschedule">af95b09fc361221095f9becdd4013137</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-05-21 16:38:41</sys_created_on>
+        <sys_db_object display_value="" name="sc_cat_item_category">sc_cat_item_category</sys_db_object>
+        <sys_id>5a7c2d9f81ac4a41ab997c80ce6d05c1</sys_id>
+        <sys_metadata>66d0701bc361221095f9becdd40131ad</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Return Reschedule.Return Reschedule</sys_name>
+        <sys_package display_value="LV Request &amp;amp; Inventory" source="x_1432404_lvr">09bfe87cc3e1221095f9becdd4013115</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="LV Request &amp;amp; Inventory">09bfe87cc3e1221095f9becdd4013115</sys_scope>
+        <sys_scope_delete display_value="">e9a374377a6643409a1321ec55a31000</sys_scope_delete>
+        <sys_update_name>sc_cat_item_category_66d0701bc361221095f9becdd40131ad</sys_update_name>
+        <sys_update_version display_value="sc_cat_item_category_66d0701bc361221095f9becdd40131ad">22d0701bc361221095f9becdd40131b1</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-05-21 16:38:41</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

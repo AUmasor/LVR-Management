@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section action="DELETE" caption="New section 1" section_id="f3908847c361221095f9becdd401312d" sys_domain="global" table="x_1432404_lvr_vehicle_tracker" version="3" view="">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>delivery_information</element>
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-05-20 18:08:40</sys_created_on>
+            <sys_id>c0a08847c361221095f9becdd4013161</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="New section 1" display_value="New section 1" name="x_1432404_lvr_vehicle_tracker" sys_domain="global" view="Default view">f3908847c361221095f9becdd401312d</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-05-20 18:08:40</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>additional_comment</element>
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-05-20 18:08:40</sys_created_on>
+            <sys_id>48a08847c361221095f9becdd4013161</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="New section 1" display_value="New section 1" name="x_1432404_lvr_vehicle_tracker" sys_domain="global" view="Default view">f3908847c361221095f9becdd401312d</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-05-20 18:08:40</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_section action="DELETE">
+            <caption>New section 1</caption>
+            <header>false</header>
+            <name>x_1432404_lvr_vehicle_tracker</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-05-20 18:08:39</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>f3908847c361221095f9becdd401312d</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_1432404_lvr_vehicle_tracker</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="LV Request &amp;amp; Inventory" source="x_1432404_lvr">09bfe87cc3e1221095f9becdd4013115</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="LV Request &amp;amp; Inventory">09bfe87cc3e1221095f9becdd4013115</sys_scope>
+            <sys_update_name>sys_ui_section_f3908847c361221095f9becdd401312d</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-05-20 18:08:39</sys_updated_on>
+            <sys_user/>
+            <title>false</title>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="LV Request &amp;amp; Inventory">09bfe87cc3e1221095f9becdd4013115</application>
+        <file_path/>
+        <instance_id>60e08d001b928a5439a54089bd4bcb2f</instance_id>
+        <instance_name>dev271598</instance_name>
+        <name>sys_ui_section_f3908847c361221095f9becdd401312d</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_ui_section caption="New section 1" section_id="f3908847c361221095f9becdd401312d" sys_domain="global" table="x_1432404_lvr_vehicle_tracker" version="3" view=""><sys_ui_element action="INSERT_OR_UPDATE"><element>delivery_information</element><position>0</position><sys_created_by>admin</sys_created_by><sys_created_on>2025-05-20 18:08:40</sys_created_on><sys_id>c0a08847c361221095f9becdd4013161</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="New section 1" display_value="New section 1" name="x_1432404_lvr_vehicle_tracker" sys_domain="global" view="Default view">f3908847c361221095f9becdd401312d</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-05-20 18:08:40</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>additional_comment</element><position>1</position><sys_created_by>admin</sys_created_by><sys_created_on>2025-05-20 18:08:40</sys_created_on><sys_id>48a08847c361221095f9becdd4013161</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="New section 1" display_value="New section 1" name="x_1432404_lvr_vehicle_tracker" sys_domain="global" view="Default view">f3908847c361221095f9becdd401312d</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-05-20 18:08:40</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_section action="INSERT_OR_UPDATE"><caption>New section 1</caption><header>false</header><name>x_1432404_lvr_vehicle_tracker</name><roles/><sys_class_name>sys_ui_section</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-05-20 18:08:39</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>f3908847c361221095f9becdd401312d</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_1432404_lvr_vehicle_tracker</sys_name><sys_overrides/><sys_package display_value="LV Request &amp;amp; Inventory" source="x_1432404_lvr">09bfe87cc3e1221095f9becdd4013115</sys_package><sys_policy/><sys_scope display_value="LV Request &amp;amp; Inventory">09bfe87cc3e1221095f9becdd4013115</sys_scope><sys_update_name>sys_ui_section_f3908847c361221095f9becdd401312d</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-05-20 18:08:39</sys_updated_on><sys_user/><title>false</title><view display_value="Default view" name="NULL">Default view</view><view_name/></sys_ui_section></sys_ui_section></record_update>]]></payload>
+        <payload_hash>-34082378</payload_hash>
+        <record_name>Vehicle Tracker</record_name>
+        <reverted_from/>
+        <source>f302f070c325221095f9becdd401315b</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-05-20 18:08:40</sys_created_on>
+        <sys_id>08a08847c361221095f9becdd4013163</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>196eee2276e0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-05-20 18:08:40</sys_updated_on>
+        <type>Form Layout</type>
+        <update_guid>8ca088470f612210b6ad4e912ae3eb62</update_guid>
+        <update_guid_history>8ca088470f612210b6ad4e912ae3eb62:-34082378</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-05-20 18:09:37</sys_created_on>
+        <sys_db_object display_value="" name="sys_ui_section">sys_ui_section</sys_db_object>
+        <sys_id>15f2c7b28b1541b0b2410bb10cd00684</sys_id>
+        <sys_metadata>f3908847c361221095f9becdd401312d</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>New section 1</sys_name>
+        <sys_package display_value="LV Request &amp;amp; Inventory" source="x_1432404_lvr">09bfe87cc3e1221095f9becdd4013115</sys_package>
+        <sys_parent display_value="Vehicle Tracker">37b2c9f1c321221095f9becdd401311a</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="LV Request &amp;amp; Inventory">09bfe87cc3e1221095f9becdd4013115</sys_scope>
+        <sys_scope_delete display_value="">e9a374377a6643409a1321ec55a31000</sys_scope_delete>
+        <sys_update_name>sys_ui_section_f3908847c361221095f9becdd401312d</sys_update_name>
+        <sys_update_version display_value="sys_ui_section_f3908847c361221095f9becdd401312d">08a08847c361221095f9becdd4013163</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-05-20 18:09:37</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

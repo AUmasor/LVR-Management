@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_include">
+    <sys_script_include action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <active>true</active>
+        <api_name>x_1432404_lvr.autoPopupLocation</api_name>
+        <caller_access/>
+        <client_callable>true</client_callable>
+        <description/>
+        <mobile_callable>false</mobile_callable>
+        <name>autoPopupLocation</name>
+        <sandbox_callable>false</sandbox_callable>
+        <script><![CDATA[/**
+ * Instructions:
+ * 1. Set the 'Name' of this Script Include to 'autoPopupLocation'.
+ * 2. Ensure the 'Client callable' checkbox is checked.
+ * 3. On the 'Accessibility' tab, ensure 'Accessible from' is set to 'All application scopes'.
+ */
+
+var autoPopupLocation = Class.create();
+
+// Add the 'global.' prefix to AbstractAjaxProcessor
+autoPopupLocation.prototype = Object.extendsObject(global.AbstractAjaxProcessor, {
+
+    /**
+     * Gets the sys_id of the location for the specified user.
+     * This function is called from the client script.
+     */
+    getLocation: function() {
+        // Get the user's sys_id passed from the client script
+        var userId = this.getParameter('sysparm_user_name');
+        var userGr = new GlideRecord('sys_user');
+
+        // If we find the user record
+        if (userGr.get(userId)) {
+            // Return the sys_id of the user's location.
+            // Assumes 'office_location' on your form is a reference field to the Location [cmn_location] table.
+            // If 'location' is not the correct field name on the user record, change it here.
+            return userGr.getValue('location');
+        }
+
+        return ''; // Return an empty string if the user is not found
+    },
+
+    type: 'autoPopupLocation'
+});
+]]></script>
+        <sys_class_name>sys_script_include</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-06-09 19:38:40</sys_created_on>
+        <sys_id>4d341f11c3c2221095f9becdd40131a5</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_name>autoPopupLocation</sys_name>
+        <sys_package display_value="LV Request &amp;amp; Inventory" source="x_1432404_lvr">09bfe87cc3e1221095f9becdd4013115</sys_package>
+        <sys_policy>read</sys_policy>
+        <sys_scope display_value="LV Request &amp;amp; Inventory">09bfe87cc3e1221095f9becdd4013115</sys_scope>
+        <sys_update_name>sys_script_include_4d341f11c3c2221095f9becdd40131a5</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-06-22 23:14:43</sys_updated_on>
+    </sys_script_include>
+    <sys_es_latest_script action="INSERT_OR_UPDATE">
+        <id>4d341f11c3c2221095f9becdd40131a5</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-06-09 19:38:39</sys_created_on>
+        <sys_id>c5059311c3c2221095f9becdd401312e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-06-09 19:38:39</sys_updated_on>
+        <table>sys_script_include</table>
+        <use_es_latest>true</use_es_latest>
+    </sys_es_latest_script>
+</record_update>

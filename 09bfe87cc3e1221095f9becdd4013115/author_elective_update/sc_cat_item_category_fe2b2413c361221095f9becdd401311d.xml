@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sc_cat_item_category">
+    <sc_cat_item_category action="DELETE">
+        <sc_cat_item display_value="Request Loaner Vehicle">58ba68dfc321221095f9becdd40131ef</sc_cat_item>
+        <sc_category display_value="Loaner Vehicle">5e0b6013c361221095f9becdd40131e8</sc_category>
+        <sys_class_name>sc_cat_item_category</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-05-21 15:53:01</sys_created_on>
+        <sys_id>fe2b2413c361221095f9becdd401311d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Loaner Vehicle.Request Loaner Vehicle</sys_name>
+        <sys_package display_value="LV Request &amp;amp; Inventory" source="x_1432404_lvr">09bfe87cc3e1221095f9becdd4013115</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="LV Request &amp;amp; Inventory">09bfe87cc3e1221095f9becdd4013115</sys_scope>
+        <sys_update_name>sc_cat_item_category_fe2b2413c361221095f9becdd401311d</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-05-21 15:53:01</sys_updated_on>
+    </sc_cat_item_category>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="LV Request &amp;amp; Inventory">09bfe87cc3e1221095f9becdd4013115</application>
+        <file_path/>
+        <instance_id>60e08d001b928a5439a54089bd4bcb2f</instance_id>
+        <instance_name>dev271598</instance_name>
+        <name>sc_cat_item_category_fe2b2413c361221095f9becdd401311d</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sc_cat_item_category"><sc_cat_item_category action="INSERT_OR_UPDATE"><sc_cat_item display_value="Request Loaner Vehicle">58ba68dfc321221095f9becdd40131ef</sc_cat_item><sc_category display_value="Loaner Vehicle">5e0b6013c361221095f9becdd40131e8</sc_category><sys_class_name>sc_cat_item_category</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-05-21 15:53:01</sys_created_on><sys_id>fe2b2413c361221095f9becdd401311d</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Loaner Vehicle.Request Loaner Vehicle</sys_name><sys_package display_value="LV Request &amp;amp; Inventory" source="x_1432404_lvr">09bfe87cc3e1221095f9becdd4013115</sys_package><sys_policy/><sys_scope display_value="LV Request &amp;amp; Inventory">09bfe87cc3e1221095f9becdd4013115</sys_scope><sys_update_name>sc_cat_item_category_fe2b2413c361221095f9becdd401311d</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-05-21 15:53:01</sys_updated_on></sc_cat_item_category></record_update>]]></payload>
+        <payload_hash>541895673</payload_hash>
+        <record_name>Loaner Vehicle.Request Loaner Vehicle</record_name>
+        <reverted_from/>
+        <source>f302f070c325221095f9becdd401315b</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-05-21 15:53:01</sys_created_on>
+        <sys_id>3a2b2413c361221095f9becdd401312e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>196f38c512d0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-05-21 15:53:01</sys_updated_on>
+        <type>Catalog Item Category</type>
+        <update_guid>3e2b241310612210799bfa3e9885122d</update_guid>
+        <update_guid_history>3e2b241310612210799bfa3e9885122d:541895673</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="Loaner Vehicle.Request Loaner Vehicle">1a85fc5fc361221095f9becdd40131dd</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-05-21 16:38:19</sys_created_on>
+        <sys_db_object display_value="" name="sc_cat_item_category">sc_cat_item_category</sys_db_object>
+        <sys_id>07b5441221c243cea991bad7bea4ae24</sys_id>
+        <sys_metadata>fe2b2413c361221095f9becdd401311d</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Loaner Vehicle.Request Loaner Vehicle</sys_name>
+        <sys_package display_value="LV Request &amp;amp; Inventory" source="x_1432404_lvr">09bfe87cc3e1221095f9becdd4013115</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="LV Request &amp;amp; Inventory">09bfe87cc3e1221095f9becdd4013115</sys_scope>
+        <sys_scope_delete display_value="">e9a374377a6643409a1321ec55a31000</sys_scope_delete>
+        <sys_update_name>sc_cat_item_category_fe2b2413c361221095f9becdd401311d</sys_update_name>
+        <sys_update_version display_value="sc_cat_item_category_fe2b2413c361221095f9becdd401311d">3a2b2413c361221095f9becdd401312e</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-05-21 16:38:19</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

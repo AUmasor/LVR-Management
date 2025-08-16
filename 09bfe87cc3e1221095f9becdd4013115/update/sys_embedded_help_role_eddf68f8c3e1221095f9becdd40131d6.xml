@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_embedded_help_role">
+    <sys_embedded_help_role action="INSERT_OR_UPDATE">
+        <order>1000</order>
+        <role display_value="x_1432404_lvr.lvr_user" name="x_1432404_lvr.lvr_user">2ddf68f8c3e1221095f9becdd40131d4</role>
+        <sys_class_name>sys_embedded_help_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-05-13 21:48:37</sys_created_on>
+        <sys_id>eddf68f8c3e1221095f9becdd40131d6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>2ddf68f8c3e1221095f9becdd40131d4</sys_name>
+        <sys_package display_value="LV Request &amp;amp; Inventory" source="x_1432404_lvr">09bfe87cc3e1221095f9becdd4013115</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="LV Request &amp;amp; Inventory">09bfe87cc3e1221095f9becdd4013115</sys_scope>
+        <sys_update_name>sys_embedded_help_role_eddf68f8c3e1221095f9becdd40131d6</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-05-13 21:48:37</sys_updated_on>
+    </sys_embedded_help_role>
+</record_update>
